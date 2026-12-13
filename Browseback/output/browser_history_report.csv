@@ -1,0 +1,13 @@
+url,title,timestamp,domain,search_term
+https://www.google.com/search?q=python+tutorial,Python Tutorial,2026-12-10 09:15:00,google.com,python tutorial
+https://www.youtube.com,YouTube,2026-12-10 09:30:00,youtube.com,No search term
+https://www.github.com,GitHub,2026-12-10 10:00:00,github.com,No search term
+https://www.google.com/search?q=data+analysis,Data Analysis,2026-12-10 11:15:00,google.com,data analysis
+https://www.wikipedia.org,Wikipedia,2026-12-10 12:00:00,wikipedia.org,No search term
+https://www.youtube.com,YouTube,2026-12-10 13:30:00,youtube.com,No search term
+https://www.google.com/search?q=digital+forensics,Digital Forensics,2026-12-11 09:00:00,google.com,digital forensics
+https://www.github.com,GitHub,2026-12-11 10:30:00,github.com,No search term
+https://www.stackoverflow.com,Stack Overflow,2026-12-11 11:00:00,stackoverflow.com,No search term
+https://www.google.com,Google,2026-12-11 12:15:00,google.com,No search term
+https://www.youtube.com,YouTube,2026-12-11 14:00:00,youtube.com,No search term
+https://www.wikipedia.org,Wikipedia,2026-12-11 15:30:00,wikipedia.org,No search term

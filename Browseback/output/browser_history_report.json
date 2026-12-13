@@ -1,0 +1,113 @@
+{
+    "report_title": "BrowseBack Forensic Report",
+    "generated_on": "2026-12-11 19:32:28",
+    "total_visits": 12,
+    "top_websites": [
+        {
+            "website": "google.com",
+            "visits": 4
+        },
+        {
+            "website": "youtube.com",
+            "visits": 3
+        },
+        {
+            "website": "github.com",
+            "visits": 2
+        },
+        {
+            "website": "wikipedia.org",
+            "visits": 2
+        },
+        {
+            "website": "stackoverflow.com",
+            "visits": 1
+        }
+    ],
+    "browsing_records": [
+        {
+            "url": "https://www.google.com/search?q=python+tutorial",
+            "title": "Python Tutorial",
+            "timestamp": "2026-12-10 09:15:00",
+            "domain": "google.com",
+            "search_term": "python tutorial"
+        },
+        {
+            "url": "https://www.youtube.com",
+            "title": "YouTube",
+            "timestamp": "2026-12-10 09:30:00",
+            "domain": "youtube.com",
+            "search_term": "No search term"
+        },
+        {
+            "url": "https://www.github.com",
+            "title": "GitHub",
+            "timestamp": "2026-12-10 10:00:00",
+            "domain": "github.com",
+            "search_term": "No search term"
+        },
+        {
+            "url": "https://www.google.com/search?q=data+analysis",
+            "title": "Data Analysis",
+            "timestamp": "2026-12-10 11:15:00",
+            "domain": "google.com",
+            "search_term": "data analysis"
+        },
+        {
+            "url": "https://www.wikipedia.org",
+            "title": "Wikipedia",
+            "timestamp": "2026-12-10 12:00:00",
+            "domain": "wikipedia.org",
+            "search_term": "No search term"
+        },
+        {
+            "url": "https://www.youtube.com",
+            "title": "YouTube",
+            "timestamp": "2026-12-10 13:30:00",
+            "domain": "youtube.com",
+            "search_term": "No search term"
+        },
+        {
+            "url": "https://www.google.com/search?q=digital+forensics",
+            "title": "Digital Forensics",
+            "timestamp": "2026-12-11 09:00:00",
+            "domain": "google.com",
+            "search_term": "digital forensics"
+        },
+        {
+            "url": "https://www.github.com",
+            "title": "GitHub",
+            "timestamp": "2026-12-11 10:30:00",
+            "domain": "github.com",
+            "search_term": "No search term"
+        },
+        {
+            "url": "https://www.stackoverflow.com",
+            "title": "Stack Overflow",
+            "timestamp": "2026-12-11 11:00:00",
+            "domain": "stackoverflow.com",
+            "search_term": "No search term"
+        },
+        {
+            "url": "https://www.google.com",
+            "title": "Google",
+            "timestamp": "2026-12-11 12:15:00",
+            "domain": "google.com",
+            "search_term": "No search term"
+        },
+        {
+            "url": "https://www.youtube.com",
+            "title": "YouTube",
+            "timestamp": "2026-12-11 14:00:00",
+            "domain": "youtube.com",
+            "search_term": "No search term"
+        },
+        {
+            "url": "https://www.wikipedia.org",
+            "title": "Wikipedia",
+            "timestamp": "2026-12-11 15:30:00",
+            "domain": "wikipedia.org",
+            "search_term": "No search term"
+        }
+    ]
+}
